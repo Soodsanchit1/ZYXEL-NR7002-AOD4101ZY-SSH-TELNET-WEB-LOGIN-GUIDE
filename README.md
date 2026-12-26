@@ -136,6 +136,5 @@ Same pattern against the Telnet page:
 
 ---
 
-*Scope: this document stops at getting a shell. Everything past the login —
-carrier unlock, SIM handling, LuCI/theme work, SMS and other tweaks — lives
-elsewhere and is deliberately left out here.*
+*This document is about one thing: getting an SSH or Telnet shell on the unit
+through its stock web UI.*
