@@ -136,6 +136,6 @@ Same pattern against the Telnet page:
 
 ---
 
-*This guide covers only enabling SSH/Telnet through the stock web UI. Carrier
-unlock, SIM switching, LuCI/theme, SMS and the rest are intentionally out of
-scope.*
+*Scope: this document stops at getting a shell. Everything past the login —
+carrier unlock, SIM handling, LuCI/theme work, SMS and other tweaks — lives
+elsewhere and is deliberately left out here.*
